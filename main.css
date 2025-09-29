@@ -1,0 +1,186 @@
+body {
+  background-image: url("pictures/marek-pavlik-6-mYdCNphs4-unsplash.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+* {
+    text-decoration: none;
+    list-style-type: none;  
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    
+    backdrop-filter: blur(3px);
+    font-size: 12px;
+}
+.navbar .navdiv {
+    display: block;
+    cursor: default;
+
+}
+.navbar .navdiv li {
+    display: inline-block;
+    color: white;
+    list-style-type: none;
+    cursor: pointer;
+    margin-left: 4px;
+    padding: 5px;
+}
+.navbar .navdiv a {
+    color: white;
+    text-decoration: none;
+}
+.logo {
+    color: white;
+    font-weight: 200px;
+    transform: translateY(17px);
+    cursor: default;
+}
+.container {
+    width: 100%;
+  
+}
+.container .content h3:nth-child(1),
+.container .content h1:nth-child(2),
+.container .content p:nth-child(3),
+.container .content a:nth-child(4) {
+    opacity: 0;
+    filter: blur(10px);
+    animation: showContent 0.5s 0.7s ease-in-out 1 forwards;
+    transform: translateY(10px);
+
+   
+
+}
+@keyframes showContent {
+    to {
+        opacity: 1;
+        filter: blur(0);
+        transform: translateY(-10px);
+    }
+}.container .content h3:nth-child(1) {
+    animation-delay: 0.2s;
+    cursor: default;
+}
+.container .content h1:nth-child(2) {
+    animation-delay: 0.3s;
+    cursor: default;
+}
+.container .content p:nth-child(3) {
+    animation-delay: 0.4s;
+    cursor: default;
+}
+.container .content a:nth-child(4) {
+    animation-delay: 0.4s;
+    cursor: pointer;
+}
+.container .content {
+    color: white;
+    width: 300px;
+    height: 400px;
+    top: 20%;
+    left: 10%;
+    position: absolute;
+    padding: 10px;
+    max-width: 500px;
+    width: 50%;
+
+    font-size: 12px;
+}
+.container .content a {
+    color: black;
+    background-color: rgb(255, 255, 255);
+    width: 100px;
+    border-radius: 5px;
+    padding: 5px;
+    text-transform: uppercase;
+    font-weight: 300px;
+    transition-duration: 0.4s;
+    transition-timing-function: ease-in-out;
+    cursor: pointer;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+.container .content a:hover {
+    color: white;
+    background-color: rgba(255, 255, 255, 0.267);
+}
+.aboutContainer {
+    padding: 15px;
+}
+.aboutContainerContent {
+    max-width: 300px;
+    width: 40%;
+    height: 300px;
+    
+    top: 25%;
+    left: 10%;
+    position: absolute;
+    padding: 10px;
+
+    font-size: 12px;
+
+}
+.aboutContainer p{
+    color: white
+}
+.aboutContainer p:nth-child(1),
+.aboutContainer p:nth-child(2) {
+    opacity: 0;
+    filter: blur(10px);
+    animation: showaboutContainer 0.4s 0.4s ease-in-out 1 forwards;
+    transform: translateY(10px);
+}
+@keyframes showaboutContainer {
+    to {
+        opacity: 1;
+        filter: blur(0px);
+        transform: translateY(-10px);
+    }
+}
+.aboutContainer p:nth-child(2) {
+    animation-delay: 0.5s;
+}
+.contactContainer {
+    max-width: 300px;
+    width: 40%;
+    height: 300px;
+    
+    top: 25%;
+    left: 10%;
+    position: absolute;
+    padding: 10px;
+
+    font-size: 13px;
+    cursor: default;
+}
+.contactContainer p {
+    color: white;
+}
+.contactContainer p:nth-child(1),
+.contactContainer p:nth-child(2),
+.contactContainer p:nth-child(3) {
+    opacity: 0;
+    transform: translateY(10px);
+    filter: blur(10px);
+    animation: showcontactContainer 0.5s 0.3s ease-in-out 1 forwards;
+}
+@keyframes showcontactContainer {
+    to {
+         opacity: 1;
+         transform: translateY(-10px);
+         filter: blur(0px);
+    }
+}
+.contactContainer p:nth-child(1) {
+    animation-delay: 0.2s;
+}
+.contactContainer p:nth-child(2) {
+    animation-delay: 0.3s;
+}
+.contactContainer p:nth-child(3) {
+    animation-delay: 0.4s;
+}

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head> 
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" a href="main.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="navbar">
+        <div class="logo"> SCYPHIPHORA </div>
+        <div class="navdiv">
+            <ul>
+                <li onclick="home();" style="background:gray;" id="Home"><a> Home </a></li>
+                 <li onclick="about();" id="About"><a> About </a></li>
+                  <li onclick="contact();" id="Contact"><a> Contact </a></li>
+            </ul>
+        </div>
+    </div>
+    <!-- homes content -->
+     <!-- slide one -->
+     <div class="container" id="container">
+        <div class="content" id="content" style="display: block;">
+            <h3> Web Development </h3>
+                <h1> Learning & Building </h1>
+                <p> Hi, I’m a Grade 12 student and web developer in training. 
+                    I’ve been practicing for about 4 months, focusing on learning how to design 
+                    and build clean, functional, and interactive websites. 
+                    Even though I’m still learning, I enjoy every challenge and use each project 
+                    to sharpen my skills. This portfolio is a reflection of my effort, progress, 
+                    and passion for growth. </p>
+
+             <a onclick="next();"> more </a>
+        </div>
+
+
+        <!-- slide two -->
+         <div class="content" id="content2" style="display: none; width: 40%">
+            <h3> Creative Projects </h3>
+            <h1> Growing My Skills </h1>
+            <p> Im currently training as a web developer
+            I enjoy creating simple designs, learning new 
+            techniques, and applying them in small projects.
+            Though I am just starting out, 
+            I am dedicated to improving and building more creative work.This portfolio is 
+            where I share my learning journey and growth.</p>
+             <a onclick="back();"> back </a>
+        </div>
+     </div>
+
+     <!--- about content-->
+     
+      <div class="aboutContainer" id="aboutContainer" style="display: none">
+        <div class="aboutContainerContent">
+            <p> My name is Paul Pamaylaon, and I’m a Grade 12 student passionate 
+      about technology and design. I’ve been training as a web developer 
+      for about 4 months, learning to use HTML, CSS, and JavaScript to 
+      build clean and functional websites.</p>
+                 <p> I believe that every small project is a step toward becoming better. 
+      My goal is to keep improving, create meaningful work, and grow both 
+      as a student and as a future developer. This portfolio is where I 
+      share my learning journey and achievements.</p>
+        </div>
+        </div>
+        
+          <!--- contact content-->
+
+        <div class="contactContainer" id="contactContainer" style="display: none">
+             <p>
+             You can message me, if you’d like to talk about web 
+             development, projects, or ideas. I’m always open to learning and 
+            connecting with others.  
+            </p>
+            <p>
+                    Email: <a style="color: lightblue; cursor: default"> coming soon >w<</a>
+            </p>
+                    <p>
+                        Or reach me on my socials (coming soon!).
+                    </p>
+        </div>
+
+     <script src="main.js"></script>
+</body>
+</html>
